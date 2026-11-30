@@ -123,3 +123,19 @@ Burkitt-focused analyses will serve as the primary validation stage for hypothes
 The biological hypothesis is independent of any single dataset.
 
 While Burkitt lymphoma remains the central disease model, hypothesis development and methodological refinement can proceed using open-access transcriptomic resources until suitable Burkitt datasets become available.
+Open Cohort Candidate
+
+Peripheral Whole Blood
+
+Normal samples: n = 21
+Primary tumors: n = 131
+Recurrent tumors: n = 186
+
+Potential comparisons:
+
+- Normal vs Primary
+- Primary vs Recurrent
+- Normal vs Recurrent
+
+Biological rationale:
+These comparisons may capture distinct stages of transcriptomic adaptation and disease progression.
