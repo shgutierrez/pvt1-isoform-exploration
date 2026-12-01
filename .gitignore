@@ -18,3 +18,4 @@ resultados/*.csv
 
 # Raw GDC sample files (kept local; manifests document their origin)
 cohorts/*/samples/
+!resultados/qc_*.csv
