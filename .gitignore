@@ -15,3 +15,6 @@ dados_brutos/gencode.v47.transcripts.fa
 dados_brutos/PVT1.gtf
 # Resultados intermediários
 resultados/*.csv
+
+# Raw GDC sample files (kept local; manifests document their origin)
+cohorts/*/samples/
