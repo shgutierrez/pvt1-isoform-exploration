@@ -1,13 +1,14 @@
-import pandas as pd
 import os
 import subprocess
+import sys
 
-manifest = pd.read_csv(
-    "../cohorts/normal/manifest.tsv",
-    sep="\t"
-)
+import pandas as pd
 
-output_dir = "../cohorts/normal/samples"
+cohort = sys.argv[1]
+
+manifest = pd.read_csv(f"cohorts/{cohort}/manifest.tsv", sep="\t")
+
+output_dir = f"cohorts/{cohort}/samples"
 
 for uuid in manifest["id"]:
     
