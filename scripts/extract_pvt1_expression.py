@@ -1,10 +1,10 @@
 """
-Extrai o TPM de PVT1 de cada amostra de uma coorte (arquivos STAR - Counts do GDC)
-e salva uma tabela com uma linha por amostra.
+Extract PVT1 TPM from each sample of a cohort (GDC STAR - Counts files)
+and save a table with one row per sample.
 
-Construído passo a passo em 01/12/2026, a partir da coorte normal (n = 21).
+Built step by step on 2026-12-01 using the normal cohort (n = 21).
 
-Uso (dentro de ~/linfoma_lncRNA, com `conda activate bioinfo`):
+Usage (inside ~/linfoma_lncRNA, after `conda activate bioinfo`):
     python scripts/extract_pvt1_expression.py
 """
 
@@ -12,36 +12,36 @@ from pathlib import Path
 
 import pandas as pd
 
-# Qual coorte processar e onde salvar o resultado
-GRUPO = "normal"
-PASTA = Path("cohorts") / GRUPO / "samples"
-SAIDA = Path("resultados") / f"{GRUPO}_pvt1_expression.csv"
+# Which cohort to process and where to save the result
+GROUP = "normal"
+SAMPLES_DIR = Path("cohorts") / GROUP / "samples"
+OUTPUT = Path("resultados") / f"{GROUP}_pvt1_expression.csv"
 
 
-def tpm_pvt1(caminho):
-    """Lê um arquivo STAR - Counts e devolve o TPM de PVT1."""
-    # sep="\t": colunas separadas por tabulação
-    # comment="#": pula a linha "# gene-model: GENCODE v36"
-    tabela = pd.read_csv(caminho, sep="\t", comment="#")
-    # Máscara booleana: True só na linha do PVT1
-    pvt1 = tabela[tabela["gene_name"] == "PVT1"]
-    # .iloc[0] tira o número de dentro da tabela de 1 linha
+def pvt1_tpm(path):
+    """Read one STAR - Counts file and return the PVT1 TPM."""
+    # sep="\t": tab-separated columns
+    # comment="#": skip the "# gene-model: GENCODE v36" line
+    table = pd.read_csv(path, sep="\t", comment="#")
+    # Boolean mask: True only on the PVT1 row
+    pvt1 = table[table["gene_name"] == "PVT1"]
+    # .iloc[0] takes the number out of the one-row table
     return pvt1["tpm_unstranded"].iloc[0]
 
 
-# Lista os arquivos da pasta, em ordem, ignorando itens ocultos (como .git)
-arquivos = [a for a in sorted(PASTA.iterdir()) if not a.name.startswith(".")]
-print(f"{len(arquivos)} arquivos encontrados em {PASTA}")
+# List sample files in order, skipping hidden entries (such as .git)
+files = [f for f in sorted(SAMPLES_DIR.iterdir()) if not f.name.startswith(".")]
+print(f"{len(files)} files found in {SAMPLES_DIR}")
 
-# Uma linha (dicionário) por amostra
-linhas = []
-for a in arquivos:
-    linhas.append({"sample_id": a.name, "group": GRUPO, "pvt1_tpm": tpm_pvt1(a)})
+# One row (dictionary) per sample
+rows = []
+for f in files:
+    rows.append({"sample_id": f.name, "group": GROUP, "pvt1_tpm": pvt1_tpm(f)})
 
-# Junta tudo numa tabela e salva
-df = pd.DataFrame(linhas)
+# Build the table and save it
+df = pd.DataFrame(rows)
 print(df["pvt1_tpm"].describe())
 
-SAIDA.parent.mkdir(exist_ok=True)
-df.to_csv(SAIDA, index=False)
-print(f"Tabela salva em {SAIDA}")
+OUTPUT.parent.mkdir(exist_ok=True)
+df.to_csv(OUTPUT, index=False)
+print(f"Table saved to {OUTPUT}")
