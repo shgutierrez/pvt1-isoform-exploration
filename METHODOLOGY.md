@@ -1,8 +1,5 @@
 # Methodology
 
-Working conventions for this project, so that anyone can reproduce the analyses
-and follow the reasoning behind each decision.
-
 ## Notebook conventions
 
 1. **Explain before computing.** Each notebook starts with a Markdown cell stating its goal,
