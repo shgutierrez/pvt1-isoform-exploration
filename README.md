@@ -63,3 +63,12 @@ PVT1 functional diversity may arise from context-dependent selection of transcri
 - Evaluate expression patterns of candidate PVT1 transcript families.
 - Investigate possible associations between transcript family usage and disease context.
 
+## How to run the notebooks
+
+```bash
+conda activate bioinfo
+cd ~/linfoma_lncRNA
+jupyter lab --no-browser   # then open the localhost:8888 URL (with token) in the browser
+```
+
+Alternative (VS Code): run `code .` from the project folder and open the notebook from the sidebar.
