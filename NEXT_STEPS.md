@@ -139,3 +139,15 @@ Potential comparisons:
 
 Biological rationale:
 These comparisons may capture distinct stages of transcriptomic adaptation and disease progression.
+
+## Future ideas (parked, reviewed every Friday)
+
+- **PVT1 variants (lncBook HSALNG0068477-Variation.csv).** 120 variants: 74 germline GWAS SNPs (incl. lymphoma traits: rs13255292 DLBCL/NHL, rs13254990 mature B-cell neoplasm, rs2608053 / rs2019960 / rs2720680 Hodgkin, CLL, myeloma) and 47 COSMIC somatic variants, each seen in a single sample. Nine COSMIC variants are from haematopoietic/lymphoid tumours, five of them clustered within ~1.5 kb downstream of the PVT1 TSS (chr8:127,795,358–127,796,022), a pattern compatible with aberrant somatic hypermutation (AID) in B cells (reported as a novel aSHM target in Burkitt lymphoma: PVT1 promoter mutation peak, Blood 2019, PMC6428665). Germline genotypes in BLGSP are controlled-access; somatic: check whether GDC open Masked Somatic Mutation files cover non-coding PVT1.
+- **8q24 copy number** (GDC Gene Level Copy Number, if open) as a stratifier for PVT1/MYC.
+- **EBV status and MYC translocation partner** (IGH vs IGK/IGL) from the BLGSP 2022 publication supplements (Sample Matrix, clinical update).
+- **Isoforms x mutations** in TCGA-DLBC via Xena (n ≈ 47, exploratory only).
+- **lncBook transcript catalogue** (225 PVT1 transcripts from GENCODE, NONCODE, RefSeq, FANTOM, CHESS) as annotation-dependence check for H3.
+- **Proteomics arm:** confirm MYC protein stabilisation by PVT1 (GSK3B/Thr58, SKP2, HUWE1, USP28 axis; STRING MYC network) and search PVT1-interacting proteins (MS data).
+- **PVT1 intronic reads** (seen in antisense genes inside PVT1) as a proxy for nascent PVT1 transcription.
+- **FFPE BLGSP cohort (n = 137)** as replication cohort for H4.
+- **Table 1** (demographics) across all cohorts: healthy BM, AML BM, AML PB, Burkitt.

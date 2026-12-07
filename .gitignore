@@ -27,3 +27,4 @@ cohorts/**/*.tar.gz
 # Any annotation file in dados_brutos (GTF, compressed or not)
 dados_brutos/*.gtf
 dados_brutos/*.gtf.gz
+!resultados/burkitt_annotated.csv
