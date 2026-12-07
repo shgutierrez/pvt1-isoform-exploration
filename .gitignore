@@ -21,3 +21,9 @@ cohorts/*/samples/
 !resultados/qc_*.csv
 dados_brutos/beataml2/
 !resultados/aml_annotated.csv
+# GDC clinical cart archives (extracted .tsv files are kept)
+cohorts/**/*.tar.gz
+
+# Any annotation file in dados_brutos (GTF, compressed or not)
+dados_brutos/*.gtf
+dados_brutos/*.gtf.gz
