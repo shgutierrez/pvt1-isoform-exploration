@@ -28,3 +28,4 @@ cohorts/**/*.tar.gz
 dados_brutos/*.gtf
 dados_brutos/*.gtf.gz
 !resultados/burkitt_annotated.csv
+dados_brutos/blgsp_paper/
