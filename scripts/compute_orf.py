@@ -12,7 +12,7 @@ genes_alvo = {
 }
 
 arquivo = Path(
-    "/home/shgtz/linfoma_lncRNA/dados_brutos/gencode.v47.transcripts.fa"
+    "/home/shgtz/linfoma_lncRNA/raw_data/gencode.v47.transcripts.fa"
 )
 
 resultados = []
@@ -69,7 +69,7 @@ for registro in SeqIO.parse(arquivo, "fasta"):
 df_orf = pd.DataFrame(resultados)
 
 df_orf.to_csv(
-    "/home/shgtz/linfoma_lncRNA/resultados/orfs.csv",
+    "/home/shgtz/linfoma_lncRNA/results/orfs.csv",
     index=False
 )
 

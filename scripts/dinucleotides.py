@@ -11,7 +11,7 @@ genes_alvo = {
     "GAS5"
 }
 
-arquivo = "/home/shgtz/linfoma_lncRNA/dados_brutos/gencode.v47.transcripts.fa"
+arquivo = "/home/shgtz/linfoma_lncRNA/raw_data/gencode.v47.transcripts.fa"
 
 resultados = []
 
@@ -57,7 +57,7 @@ for registro in SeqIO.parse(arquivo, "fasta"):
 df_dinuc = pd.DataFrame(resultados)
 
 df_dinuc.to_csv(
-    "/home/shgtz/linfoma_lncRNA/resultados/dinucleotideos.csv",
+    "/home/shgtz/linfoma_lncRNA/results/dinucleotideos.csv",
     index=False
 )
 

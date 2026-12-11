@@ -12,7 +12,7 @@ genes_alvo = {
 }
 
 arquivo = Path(
-    "/home/shgtz/linfoma_lncRNA/dados_brutos/gencode.v47.transcripts.fa"
+    "/home/shgtz/linfoma_lncRNA/raw_data/gencode.v47.transcripts.fa"
 )
 
 resultados = []
@@ -22,24 +22,28 @@ for registro in SeqIO.parse(arquivo, "fasta"):
     campos = registro.description.split("|")
 
     gene = campos[5]
-    transcrito = campos[4]
-    tamanho = int(campos[6])
-    biotipo = campos[7]
 
     if gene in genes_alvo:
 
+        seq = str(registro.seq)
+
+        gc = (
+            seq.count("G")
+            + seq.count("C")
+        ) / len(seq) * 100
+
         resultados.append({
             "gene": gene,
-            "transcrito": transcrito,
-            "tamanho": tamanho,
-            "biotipo": biotipo
+            "transcrito": campos[4],
+            "tamanho": len(seq),
+            "gc": gc
         })
 
 df = pd.DataFrame(resultados)
 
-print(df)
-
 df.to_csv(
-    "/home/shgtz/linfoma_lncRNA/resultados/lncrnas_gencode.csv",
+    "/home/shgtz/linfoma_lncRNA/results/lncrnas_gc.csv",
     index=False
 )
+
+print(df.head())

@@ -18,7 +18,7 @@
 
 ## Sample quality control (GDC STAR - Counts, peripheral blood)
 
-Metrics computed per sample (`notebooks/01_qc_coortes.ipynb`):
+Metrics computed per sample (`notebooks/01_qc_cohorts.ipynb`):
 
 - `reads_in_genes`: sum of `unstranded` counts over genes (the `N_*` summary rows excluded),
   a measure of sequencing depth.

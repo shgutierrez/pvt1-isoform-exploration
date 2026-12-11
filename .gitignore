@@ -10,22 +10,22 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dados grandes
-dados_brutos/gencode.v47.annotation.gtf
-dados_brutos/gencode.v47.transcripts.fa
-dados_brutos/PVT1.gtf
+raw_data/gencode.v47.annotation.gtf
+raw_data/gencode.v47.transcripts.fa
+raw_data/PVT1.gtf
 # Resultados intermediários
-resultados/*.csv
+results/*.csv
 
 # Raw GDC sample files (kept local; manifests document their origin)
 cohorts/*/samples/
-!resultados/qc_*.csv
-dados_brutos/beataml2/
-!resultados/aml_annotated.csv
+!results/qc_*.csv
+raw_data/beataml2/
+!results/aml_annotated.csv
 # GDC clinical cart archives (extracted .tsv files are kept)
 cohorts/**/*.tar.gz
 
-# Any annotation file in dados_brutos (GTF, compressed or not)
-dados_brutos/*.gtf
-dados_brutos/*.gtf.gz
-!resultados/burkitt_annotated.csv
-dados_brutos/blgsp_paper/
+# Any annotation file in raw_data (GTF, compressed or not)
+raw_data/*.gtf
+raw_data/*.gtf.gz
+!results/burkitt_annotated.csv
+raw_data/blgsp_paper/

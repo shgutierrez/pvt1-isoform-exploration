@@ -15,7 +15,7 @@ import pandas as pd
 # Which cohort to process and where to save the result
 GROUP = "normal"
 SAMPLES_DIR = Path("cohorts") / GROUP / "samples"
-OUTPUT = Path("resultados") / f"{GROUP}_pvt1_expression.csv"
+OUTPUT = Path("results") / f"{GROUP}_pvt1_expression.csv"
 
 
 def pvt1_tpm(path):
