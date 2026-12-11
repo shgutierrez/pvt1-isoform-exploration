@@ -1,0 +1,84 @@
+{
+  "salmon_version": "2.13.0",
+  "samp_type": "none",
+  "opt_type": "vb",
+  "quant_errors": [],
+  "num_libraries": 1,
+  "library_types": [
+    "ISR"
+  ],
+  "frag_dist_length": 1001,
+  "frag_length_mean": 123.49754965612729,
+  "frag_length_sd": 40.745886451929394,
+  "frag_length_source": "reads",
+  "seq_bias_correct": false,
+  "gc_bias_correct": true,
+  "pos_bias_correct": false,
+  "num_bias_bins": 0,
+  "gc_bias_bins": 75,
+  "mapping_type": "mapping",
+  "keep_duplicates": false,
+  "index_seq_hash": "bd6eaa4c9c0f19db5b100d08f1a252b8d5d43d6ef70c0377940a509594017556",
+  "index_name_hash": "e99cabcdf66553b3f0909ddd47b7e263fde3ce4c5d1b2a9a16dd6986456e0859",
+  "index_seq_hash512": "b2db0a88f00617109dcdd5c6b084382a46e2c55a85b2084bf9e02d0598ed9e3acc8c9f1b43013c972fe271fc06813cb82e7d922620f9e800155f4b69745db910",
+  "index_name_hash512": "c43e42029fd8d6d7248dbad649c63d4b4512b15d1a69e00f1c19caf8553a650b6b52bfa69aec3f99d9ff0ad07392c793d0c2e4425a7bb831ddc6ae4150540e5e",
+  "index_decoy_seq_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "index_decoy_name_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "num_valid_targets": 384354,
+  "num_decoy_targets": 0,
+  "num_eq_classes": 15336,
+  "serialized_eq_classes": false,
+  "eq_class_properties": [
+    "range_factorized",
+    "gzipped"
+  ],
+  "length_classes": [
+    541,
+    733,
+    1088,
+    2018,
+    109224
+  ],
+  "num_processed": 10000000,
+  "num_mapped": 1934953,
+  "num_dovetail_fragments": 7755,
+  "num_fragments_filtered_vm": 1432764,
+  "num_alignments_below_threshold_for_mapped_fragments_vm": 16588604,
+  "percent_mapped": 19.34953,
+  "num_decoy_fragments": 0,
+  "inference_truncated_mass": 0.0,
+  "num_bootstraps": 0,
+  "num_orphan": 1374169,
+  "range_factorization_bins": 4,
+  "meta_info_complete": true,
+  "num_em_iterations": 510,
+  "em_converged": true,
+  "em_components": {
+    "stop_rule": "projected",
+    "num_components": 4715,
+    "num_unconverged": 0,
+    "num_at_max_iter": 0,
+    "fraction_reads_at_max_iter": -0.0,
+    "median_iterations": 50,
+    "stopped_at_min_iter": false
+  },
+  "detected_library_type": "ISR",
+  "inference_path": "deterministic",
+  "total_time_seconds": 76.025357429,
+  "peak_rss_kb": 1221764,
+  "diagnostics": [
+    {
+      "code": "low_mapping_rate",
+      "severity": "warning",
+      "message": "low mapping rate (19.3%): verify the reference matches the sample and that adapter/quality trimming was applied"
+    },
+    {
+      "code": "high_incompatible_fraction",
+      "severity": "warning",
+      "message": "greater than 5% of the fragments disagreed with the expected library type (ISR); see lib_format_counts.json for details"
+    }
+  ],
+  "call": "quant",
+  "start_time": "Fri Dec 11 16:19:05 2026",
+  "end_time": "Fri Dec 11 16:20:21 2026"
+}

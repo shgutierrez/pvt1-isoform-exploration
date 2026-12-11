@@ -1,0 +1,26 @@
+{
+  "read_files": [
+    "fastq/SRR39463200_1.fastq",
+    "fastq/SRR39463200_2.fastq"
+  ],
+  "expected_format": "ISR",
+  "compatible_fragment_ratio": 0.8891569800514892,
+  "num_compatible_fragments": 2860402,
+  "num_incompatible_fragments": 356580,
+  "num_assigned_fragments": 2860402,
+  "num_frags_with_concordant_consistent_mappings": 2429504,
+  "num_frags_with_inconsistent_or_orphan_mappings": 1200624,
+  "strand_mapping_bias": 0.16284044547359136,
+  "IU": 0,
+  "ISF": 472576,
+  "ISR": 2429504,
+  "OU": 0,
+  "OSF": 0,
+  "OSR": 0,
+  "MU": 0,
+  "MSF": 0,
+  "MSR": 0,
+  "U": 0,
+  "SF": 347627,
+  "SR": 380421
+}
