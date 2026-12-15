@@ -30,3 +30,4 @@ raw_data/*.gtf.gz
 !results/burkitt_annotated.csv
 raw_data/blgsp_paper/
 raw_data/GSE272403/
+results/h3_block1/
