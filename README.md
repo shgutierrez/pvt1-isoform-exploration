@@ -60,7 +60,7 @@ The question is personal. Lymphoma has been part of the story of people close to
 - Explain the goal before computing, and record every decision after it.
 - Validate on a known case before running a whole cohort.
 - Define quality criteria before looking at the result.
-
+- **Transparent AI use:** I use Claude (Anthropic) to write code and process data, always under human supervision: the questions, hypotheses, QC rules, interpretation and decisions are mine. Each project's README has an "AI use statement".
 ---
 
 ### 📫 Let's connect
